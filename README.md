@@ -12,9 +12,9 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Second-year Computer Engineering student at Matoshri College of Engineering, Nashik.
+- 🎓 Second-year Computer Engineering student.
 - 💻 Passionate about software development, problem-solving, and building real-world applications.
-- 🚀 Interested in Full-Stack Development, Artificial Intelligence, and emerging technologies.
+- 🚀 Interested in DevOps, Cloud, Full-Stack Development, Artificial Intelligence, and emerging technologies.
 - 🧠 I enjoy learning by building projects and experimenting with new tools.
 - 🏆 Actively participating in hackathons and collaborative technical events.
 - 👥 Lead at **Byte me – Student Technology Club**.
