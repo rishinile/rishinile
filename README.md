@@ -41,7 +41,7 @@
 
 - **Jijamata Gruh Udyog** – Full-stack e-commerce platform with product management, admin dashboard, and multilingual support.
 - **LAS – Listen. Assess. Respond.** – AI-assisted real-time stress and vulnerability assessment prototype.
-- **Personal AI Assistant (Jarvis)** – Exploring voice interaction, wake-word detection, and task automation.
+- **Personal AI Assistant** – Exploring voice interaction, wake-word detection, and task automation.
 
 ### 🏆 Beyond Coding
 
