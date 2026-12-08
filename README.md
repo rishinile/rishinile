@@ -61,7 +61,7 @@ I believe the best way to learn technology is to build something meaningful with
 ### 🤝 Let's Connect
 
 <p align="left">
-  <a href="https://github.com/rishinile2805">
+  <a href="https://github.com/rishinile">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/rishi-nile-7733b5393/">
